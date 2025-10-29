@@ -1,0 +1,45 @@
+{
+	"pages": [
+		{
+			"path": "pages/index/index",
+			"style": {
+				"navigationBarTitleText": "最强大脑挑战赛"
+			}
+		}
+	],
+	"subPackages": [
+		{
+			"root": "pages/play",
+			"independent": true,
+			"pages": [
+				{
+					"path": "index",
+					"style": { "navigationBarTitleText": "答题" }
+				}
+			]
+		},
+		{
+			"root": "pages/result",
+			"independent": true,
+			"pages": [
+				{
+					"path": "index",
+					"style": { "navigationBarTitleText": "结果" }
+				}
+			]
+		}
+	],
+	"preloadRule": {
+		"pages/index/index": {
+			"network": "all",
+			"packages": ["pages/play", "pages/result"]
+		}
+	},
+	"globalStyle": {
+		"navigationBarTextStyle": "black",
+		"navigationBarTitleText": "uni-app",
+		"navigationBarBackgroundColor": "#F8F8F8",
+		"backgroundColor": "#F8F8F8"
+	},
+	"uniIdRouter": {}
+}

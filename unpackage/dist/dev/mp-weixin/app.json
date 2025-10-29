@@ -1,0 +1,43 @@
+{
+  "pages": [
+    "pages/index/index"
+  ],
+  "subPackages": [
+    {
+      "root": "pages/play",
+      "pages": [
+        "index"
+      ],
+      "independent": true
+    },
+    {
+      "root": "pages/result",
+      "pages": [
+        "index"
+      ],
+      "independent": true
+    }
+  ],
+  "window": {
+    "navigationBarTextStyle": "black",
+    "navigationBarTitleText": "uni-app",
+    "navigationBarBackgroundColor": "#F8F8F8",
+    "backgroundColor": "#F8F8F8"
+  },
+  "preloadRule": {
+    "pages/index/index": {
+      "network": "all",
+      "packages": [
+        "pages/play",
+        "pages/result"
+      ]
+    }
+  },
+  "requiredPrivateInfos": [],
+  "permission": {
+    "scope.userLocation": {
+      "desc": "用于提供更好的服务"
+    }
+  },
+  "usingComponents": {}
+}

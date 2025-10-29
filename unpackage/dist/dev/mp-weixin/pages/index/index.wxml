@@ -1,0 +1,1 @@
+<view class="content"><view class="game">{{''+game+''}}</view><view data-event-opts="{{[['tap',[['startGame',['$event']]]]]}}" class="start" bindtap="__e">{{''+title+''}}</view><ad class="banner-ad" unit-id="adunit-your-banner-id-here" ad-type="banner" ad-theme="white" data-event-opts="{{[['error',[['onAdError',['$event']]]]]}}" binderror="__e"></ad></view>
